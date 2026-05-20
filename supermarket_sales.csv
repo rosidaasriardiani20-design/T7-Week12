@@ -1,0 +1,61 @@
+Invoice ID,Branch,City,Customer Type,Gender,Product Line,Unit Price,Quantity,Payment,Rating,Tax 5%,Total
+INV-499774,B,Yangon,Member,Male,Home and lifestyle,57.36,4,Credit card,9.0,11.47,240.91
+INV-499228,C,Yangon,Normal,Female,Electronic accessories,69.19,5,Credit card,4.1,17.3,363.25
+INV-947392,C,Naypyitaw,Member,Female,Fashion accessories,36.22,8,Credit card,7.2,14.49,304.25
+INV-706141,A,Naypyitaw,Normal,Female,Home and lifestyle,62.87,9,Ewallet,4.3,28.29,594.12
+INV-673603,B,Mandalay,Member,Male,Sports and travel,67.39,9,Cash,6.5,30.33,636.84
+INV-485604,C,Mandalay,Member,Male,Health and beauty,84.03,5,Ewallet,4.0,21.01,441.16
+INV-751641,A,Naypyitaw,Normal,Female,Health and beauty,38.72,4,Credit card,4.3,7.74,162.62
+INV-791832,A,Naypyitaw,Member,Female,Food and beverages,79.87,5,Credit card,8.8,19.97,419.32
+INV-882351,A,Naypyitaw,Member,Male,Health and beauty,71.88,3,Credit card,4.8,10.78,226.42
+INV-936161,A,Mandalay,Normal,Female,Sports and travel,44.63,5,Ewallet,7.4,11.16,234.31
+INV-670677,C,Mandalay,Normal,Female,Fashion accessories,77.24,5,Ewallet,8.5,19.31,405.51
+INV-566806,A,Mandalay,Member,Female,Food and beverages,53.61,6,Cash,4.7,16.08,337.74
+INV-935016,A,Yangon,Normal,Female,Health and beauty,40.54,4,Cash,5.1,8.11,170.27
+INV-869239,B,Yangon,Member,Female,Fashion accessories,79.57,5,Credit card,4.3,19.89,417.74
+INV-959317,B,Naypyitaw,Member,Male,Fashion accessories,73.91,3,Credit card,9.9,11.09,232.82
+INV-673324,B,Naypyitaw,Member,Female,Health and beauty,48.77,2,Credit card,8.3,4.88,102.42
+INV-640028,A,Mandalay,Member,Male,Health and beauty,75.1,6,Ewallet,4.9,22.53,473.13
+INV-683704,B,Naypyitaw,Member,Female,Sports and travel,28.06,4,Credit card,7.4,5.61,117.85
+INV-679852,B,Yangon,Member,Male,Sports and travel,92.11,9,Cash,5.3,41.45,870.44
+INV-660145,C,Mandalay,Member,Male,Home and lifestyle,87.39,3,Cash,9.1,13.11,275.28
+INV-135302,C,Yangon,Normal,Female,Sports and travel,17.13,6,Cash,9.6,5.14,107.92
+INV-943972,A,Naypyitaw,Normal,Male,Home and lifestyle,25.58,8,Ewallet,8.7,10.23,214.87
+INV-844062,B,Naypyitaw,Normal,Male,Electronic accessories,61.76,9,Cash,7.4,27.79,583.63
+INV-791358,B,Naypyitaw,Member,Female,Fashion accessories,76.43,9,Cash,7.9,34.39,722.26
+INV-731054,B,Naypyitaw,Member,Male,Electronic accessories,88.33,3,Credit card,7.5,13.25,278.24
+INV-534666,B,Mandalay,Normal,Female,Home and lifestyle,68.52,9,Credit card,7.5,30.83,647.51
+INV-156356,A,Naypyitaw,Member,Male,Food and beverages,89.97,7,Credit card,6.5,31.49,661.28
+INV-686527,C,Mandalay,Normal,Female,Fashion accessories,68.83,5,Credit card,5.3,17.21,361.36
+INV-456950,C,Naypyitaw,Normal,Male,Food and beverages,56.66,7,Ewallet,8.3,19.83,416.45
+INV-865348,B,Naypyitaw,Member,Female,Fashion accessories,44.74,3,Ewallet,4.8,6.71,140.93
+INV-931161,C,Mandalay,Member,Female,Sports and travel,53.73,9,Ewallet,7.4,24.18,507.75
+INV-770909,C,Yangon,Normal,Male,Health and beauty,40.63,8,Credit card,4.8,16.25,341.29
+INV-736305,A,Naypyitaw,Normal,Male,Health and beauty,62.31,5,Ewallet,5.0,15.58,327.13
+INV-779430,B,Naypyitaw,Normal,Female,Health and beauty,57.52,8,Cash,4.9,23.01,483.17
+INV-257548,A,Naypyitaw,Normal,Female,Home and lifestyle,23.35,3,Credit card,8.3,3.5,73.55
+INV-381130,A,Yangon,Normal,Female,Electronic accessories,43.22,4,Credit card,4.5,8.64,181.52
+INV-453803,B,Mandalay,Normal,Male,Home and lifestyle,92.63,9,Cash,8.5,41.68,875.35
+INV-731016,C,Naypyitaw,Member,Female,Health and beauty,18.68,3,Cash,4.4,2.8,58.84
+INV-284968,C,Mandalay,Normal,Male,Sports and travel,46.89,6,Credit card,4.9,14.07,295.41
+INV-564945,C,Naypyitaw,Member,Male,Electronic accessories,25.7,8,Cash,7.9,10.28,215.88
+INV-210669,C,Yangon,Member,Female,Fashion accessories,39.37,3,Credit card,7.0,5.91,124.02
+INV-582171,B,Mandalay,Member,Male,Health and beauty,76.31,5,Cash,4.0,19.08,400.63
+INV-434539,C,Naypyitaw,Normal,Male,Food and beverages,81.89,2,Credit card,8.5,8.19,171.97
+INV-453021,A,Yangon,Normal,Female,Electronic accessories,92.3,8,Credit card,5.5,36.92,775.32
+INV-331231,C,Yangon,Member,Male,Food and beverages,76.44,2,Ewallet,8.5,7.64,160.52
+INV-612042,A,Mandalay,Normal,Female,Sports and travel,75.42,7,Cash,5.3,26.4,554.34
+INV-282838,A,Mandalay,Member,Female,Electronic accessories,92.12,3,Cash,5.0,13.82,290.18
+INV-448048,B,Mandalay,Member,Female,Electronic accessories,38.94,4,Credit card,5.9,7.79,163.55
+INV-412052,B,Yangon,Normal,Female,Electronic accessories,80.66,8,Ewallet,6.9,32.26,677.54
+INV-847504,B,Mandalay,Normal,Female,Sports and travel,90.72,8,Credit card,9.1,36.29,762.05
+INV-659337,C,Naypyitaw,Normal,Female,Health and beauty,82.66,1,Credit card,5.3,4.13,86.79
+INV-333055,B,Yangon,Member,Male,Food and beverages,82.12,9,Credit card,9.2,36.95,776.03
+INV-409567,B,Mandalay,Member,Female,Sports and travel,92.01,4,Cash,7.9,18.4,386.44
+INV-785154,C,Yangon,Normal,Female,Health and beauty,48.23,9,Ewallet,7.9,21.7,455.77
+INV-858038,B,Mandalay,Member,Female,Sports and travel,73.29,5,Cash,9.2,18.32,384.77
+INV-230663,A,Yangon,Normal,Female,Home and lifestyle,39.84,1,Credit card,8.7,1.99,41.83
+INV-226491,C,Yangon,Member,Female,Electronic accessories,84.5,6,Ewallet,7.9,25.35,532.35
+INV-356203,B,Naypyitaw,Member,Male,Electronic accessories,57.72,8,Ewallet,5.4,23.09,484.85
+INV-909658,C,Mandalay,Normal,Male,Home and lifestyle,21.66,4,Ewallet,5.0,4.33,90.97
+INV-782300,B,Naypyitaw,Member,Male,Fashion accessories,58.51,8,Cash,8.3,23.4,491.48
